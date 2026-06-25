@@ -1,0 +1,371 @@
+/* ===== VARIABLES CHARTE GRAPHIQUE COMPATIBLE ===== */
+:root {
+  --cyan-primary: #12BDB3;      /* Turquoise iconique */
+  --coral-red: #FF3B30;         /* Rouge corail éclatant pour les boutons */
+  --text-dark: #222222;
+  --text-gray-muted: #777777;
+  --card-border: #EAEAEA;
+  --bg-pure-white: #ffffff;
+  --bg-light-box: #F8F9FA;
+}
+
+.contact-page-clean {
+  background-color: var(--bg-pure-white);
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: var(--text-dark);
+}
+
+/* ===== EN-TÊTE HERO DESIGN LUMINEUX ===== */
+.contact-hero-header {
+  position: relative;
+  height: 45vh;
+  min-height: 320px;
+  background-image: url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-light-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.85) 100%);
+  z-index: 1;
+}
+
+.header-content-box {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.agency-badge {
+  background-color: var(--cyan-primary);
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 3px;
+  letter-spacing: 1.5px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.header-content-box h1 {
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: #222;
+  margin: 0;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.main-agency-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #111;
+  text-transform: uppercase;
+  margin-top: -5px;
+  letter-spacing: -1px;
+  display: block;
+}
+
+.header-content-box p {
+  color: #555;
+  font-size: 1rem;
+  max-width: 620px;
+  margin: 10px auto 0;
+  line-height: 1.6;
+}
+
+/* ===== LAYOUT CENTRAL CONFIGURATION ===== */
+.contact-main-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.contact-layout-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* ===== BLOC DU FORMULAIRE ===== */
+.contact-form-section {
+  background-color: #ffffff;
+}
+
+.form-block-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.clean-agency-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-input-group input,
+.form-input-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: var(--bg-light-box);
+  color: var(--text-dark);
+  box-sizing: border-box;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-input-group input:focus,
+.form-input-group textarea:focus {
+  border-color: var(--cyan-primary);
+  background-color: #fff;
+}
+
+/* Évaluation étoiles */
+.form-rating-block {
+  background-color: var(--bg-light-box);
+  padding: 15px 20px;
+  border-radius: 4px;
+  border: 1px solid var(--card-border);
+}
+
+.rating-label-title {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.stars-flex-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stars-interactive-row {
+  display: flex;
+  gap: 4px;
+}
+
+.star-item {
+  font-size: 1.6rem;
+  color: #DDD;
+  cursor: pointer;
+  transition: color 0.15s ease;
+  user-select: none;
+}
+
+.star-item.active,
+.star-item:hover {
+  color: #FFCC00; /* Jaune or pour les étoiles actives */
+}
+
+.rating-status-text {
+  font-size: 0.85rem;
+  color: var(--text-gray-muted);
+  font-weight: 600;
+}
+
+/* Bouton Soumettre Rouge Corail */
+.form-submit-coral-btn {
+  background-color: var(--coral-red);
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  letter-spacing: 0.5px;
+  align-self: flex-start;
+}
+
+.form-submit-coral-btn:hover {
+  background-color: #D62F26;
+}
+
+/* ===== BLOC SUCCESS MESSAGE ===== */
+.success-message-box {
+  background-color: #EBFBFA;
+  border: 1px solid rgba(18, 189, 179, 0.3);
+  padding: 30px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.success-message-box p {
+  color: #0F948C;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ===== BLOCS INFOS SIDEBAR (STYLE CARTES) ===== */
+.contact-sidebar-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-card-clean {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.info-icon-badge {
+  width: 46px;
+  height: 46px;
+  background-color: #EBFBFA;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.info-card-content h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  text-transform: uppercase;
+  color: #333;
+  letter-spacing: 0.3px;
+}
+
+.info-card-content p {
+  font-size: 0.9rem;
+  color: var(--text-gray-muted);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Section Réseaux Sociaux Spécifique */
+.social-wrapper-card {
+  padding: 22px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.social-links-flex {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.social-clean-link {
+  font-size: 0.78rem;
+  background-color: var(--bg-light-box);
+  color: #555;
+  padding: 6px 14px;
+  border-radius: 3px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--card-border);
+  transition: all 0.2s ease;
+}
+
+.social-clean-link:hover {
+  background-color: var(--cyan-primary);
+  color: #fff;
+  border-color: var(--cyan-primary);
+}
+
+/* ===== SECTION GOOGLE MAPS DESIGN IMMERSIF ===== */
+.clean-map-section {
+  padding: 50px 0 80px;
+  border-top: 1px solid var(--card-border);
+  background-color: var(--bg-light-box);
+}
+
+.map-section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.map-embed-placeholder {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: calc(100% - 40px);
+  height: 350px;
+  background-color: #FFF;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.map-inner-content {
+  text-align: center;
+}
+
+.map-central-icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.map-location-text {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 5px 0;
+}
+
+.map-sub-note {
+  font-size: 0.82rem;
+  color: var(--text-gray-muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .contact-layout-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .form-submit-coral-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-agency-title { font-size: 2.6rem; }
+}

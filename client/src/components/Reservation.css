@@ -1,0 +1,33 @@
+.reservation-page {
+  padding: 60px 0;
+  max-width: 600px;
+}
+.reservation-form {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+.reservation-form .form-group {
+  margin-bottom: 20px;
+}
+.reservation-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.reservation-form input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+.reservation-form input:focus {
+  border-color: #E11D2A;
+}
+.reservation-form .btn-primary {
+  width: 100%;
+  padding: 14px;
+}

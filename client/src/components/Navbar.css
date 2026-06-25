@@ -1,0 +1,216 @@
+/* ===== VARIABLES DU THÈME MAQUETTE ===== */
+:root {
+  --nav-bg: #ffffff;
+  --nav-text: #666666;
+  --nav-text-hover: #12BDB3; /* Le turquoise de l'image */
+  --nav-accent: #12BDB3;
+  --border-color: #f0f0f0;
+}
+
+/* ===== NAVBAR PRINCIPALE ===== */
+.navbar {
+  background: var(--nav-bg);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid var(--border-color);
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== LOGO MINI-AGENCE ===== */
+.logo a {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #333333;
+  text-decoration: none;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: opacity 0.3s;
+}
+
+.logo .logo-accent {
+  color: var(--nav-accent);
+  font-weight: 400;
+}
+
+/* ===== CONTENEUR DU MENU ===== */
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* ===== LIENS DE NAVIGATION ===== */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: var(--nav-text);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 8px 0;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: capitalize;
+}
+
+/* Indicateur actif / Hover (Petite ligne sous le lien) */
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: var(--nav-accent);
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: var(--nav-text-hover);
+}
+
+/* ===== BOUTONS AUTHENTIFICATION COMPACTS ===== */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-left: 1px solid var(--border-color);
+  padding-left: 25px;
+}
+
+/* Bouton Login Minimaliste */
+.login-btn {
+  color: var(--nav-text) !important;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.3s;
+  background: none !important;
+  border: none !important;
+  padding: 8px 12px !important;
+}
+
+.login-btn:hover {
+  color: var(--nav-accent) !important;
+}
+
+/* Bouton Sign Up Turquoise */
+.signup-btn {
+  background: var(--nav-accent) !important;
+  color: #ffffff !important;
+  text-decoration: none;
+  padding: 8px 20px !important;
+  border-radius: 4px !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  border: 1px solid var(--nav-accent) !important;
+  transition: all 0.3s ease !important;
+}
+
+.signup-btn:hover {
+  background: #ffffff !important;
+  color: var(--nav-accent) !important;
+  box-shadow: 0 4px 12px rgba(18, 189, 179, 0.2);
+}
+
+/* ===== DOUBLE HAMBURGER MOBILE ===== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Animation hamburger en croix si ouvert */
+.hamburger.toggle span:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+.hamburger.toggle span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.toggle span:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+/* ===== RESPONSIVE TABLETTE & MOBILE ===== */
+@media (max-width: 992px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-container {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--nav-bg);
+    padding: 30px 0;
+    gap: 25px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    border-top: 1px solid var(--border-color);
+  }
+
+  .nav-container.active {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .nav-links li a {
+    font-size: 1.1rem;
+    padding: 5px 0;
+  }
+
+  .auth-buttons {
+    flex-direction: column;
+    width: 80%;
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    gap: 15px;
+  }
+
+  .login-btn, .signup-btn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}

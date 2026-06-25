@@ -1,0 +1,40 @@
+.trip-detail {
+  padding: 60px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.trip-image {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+}
+.trip-info h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+}
+.trip-region {
+  color: #888;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+.trip-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.trip-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #E11D2A;
+  margin-bottom: 25px;
+}
+@media (max-width: 768px) {
+  .trip-detail {
+    grid-template-columns: 1fr;
+  }
+  .trip-image {
+    height: 250px;
+  }
+}

@@ -1,0 +1,326 @@
+/* ===== VARIABLES CHARTE GRAPHIQUE MAQUETTE ===== */
+:root {
+  --cyan-primary: #12BDB3;      /* Le turquoise vif de l'image */
+  --cyan-hover: #0e9d95;
+  --text-dark: #333333;
+  --text-gray-muted: #777777;
+  --card-border: #EAEAEA;
+  --bg-pure-white: #ffffff;
+  --bg-light-box: #F8F9FA;
+}
+
+.destinations-page-clean {
+  background-color: var(--bg-pure-white);
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: var(--text-dark);
+}
+
+/* ===== EN-TÊTE HERO DESIGN AIR ===== */
+.destinations-hero-header {
+  position: relative;
+  height: 45vh;
+  min-height: 320px;
+  background-image: url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.destinations-light-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.85) 100%);
+  z-index: 1;
+}
+
+.header-content-box {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+}
+
+.agency-badge {
+  background-color: var(--cyan-primary);
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 3px;
+  letter-spacing: 1.5px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.header-content-box h1 {
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: #222;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.main-agency-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #111;
+  text-transform: uppercase;
+  margin-top: -5px;
+  letter-spacing: -1px;
+}
+
+.header-content-box p {
+  color: #555;
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 10px auto 0;
+  line-height: 1.6;
+}
+
+/* ===== FILTRES ET ENTRÉES DE RECHERCHE ===== */
+.filters-container-box {
+  background-color: var(--bg-light-box);
+  border-top: 1px solid var(--card-border);
+  border-bottom: 1px solid var(--card-border);
+  padding: 25px 0;
+}
+
+.filters-flex-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.search-input-wrapper {
+  position: relative;
+  flex: 2;
+  min-width: 280px;
+}
+
+.search-input-wrapper input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #fff;
+  color: var(--text-dark);
+  box-sizing: border-box;
+}
+
+.search-input-wrapper input:focus {
+  border-color: var(--cyan-primary);
+}
+
+.search-icon-inside {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-gray-muted);
+}
+
+.select-dropdown-wrapper {
+  flex: 1;
+  min-width: 200px;
+}
+
+.select-dropdown-wrapper select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 0.95rem;
+  color: #555;
+  outline: none;
+  cursor: pointer;
+}
+
+/* COMPTEUR DE RÉSULTATS */
+.total-results-badge {
+  padding: 20px 0 0;
+  color: var(--text-gray-muted);
+  font-size: 0.95rem;
+}
+
+/* ===== BLOCS RÉGIONAUX ET CARTES ===== */
+.main-grid-content {
+  padding-bottom: 80px;
+}
+
+.regional-block {
+  margin-top: 50px;
+}
+
+.regional-header {
+  margin-bottom: 25px;
+}
+
+.regional-title-label {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #222;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.title-accent-line {
+  width: 50px;
+  height: 3px;
+  background-color: var(--cyan-primary);
+  margin-top: 8px;
+}
+
+/* Disposition en grille des cartes de l'image */
+.agency-cards-layout-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* Style individuel de carte "Maquette épurée" */
+.clean-agency-card {
+  background-color: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.clean-agency-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Boîtier d'image */
+.card-media-box {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+}
+
+.card-main-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.clean-agency-card:hover .card-main-thumbnail {
+  transform: scale(1.08);
+}
+
+/* Bandeau translucide turquoise bas de l'image */
+.card-gradient-tag {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(18, 189, 179, 0.9);
+  color: white;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.destination-name-txt {
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.destination-badge-tag {
+  font-size: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Contenu textuel sous la carte */
+.card-description-box {
+  padding: 20px;
+}
+
+.card-description-box h3 {
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+  color: var(--cyan-primary);
+  font-weight: 700;
+}
+
+.card-description-box p {
+  font-size: 0.88rem;
+  color: var(--text-gray-muted);
+  line-height: 1.5;
+  margin: 0 0 20px 0;
+}
+
+/* Pied de carte avec étoiles et prix */
+.card-action-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #F0F0F0;
+  padding-top: 15px;
+}
+
+.rating-stars-box {
+  font-size: 0.85rem;
+  color: #ffb400;
+}
+
+.price-tag-value {
+  display: block;
+  color: #333;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-top: 2px;
+}
+
+/* Bouton turquoise SEE ALL de l'image */
+.card-turquoise-btn {
+  background-color: var(--cyan-primary);
+  color: #fff;
+  border: none;
+  padding: 7px 18px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.card-turquoise-btn:hover {
+  background-color: var(--cyan-hover);
+}
+
+/* AUCUN RÉSULTAT */
+.empty-results-box {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-gray-muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .main-agency-title { font-size: 2.6rem; }
+  .filters-flex-wrapper { flex-direction: column; align-items: stretch; }
+  .regional-title-label { font-size: 1.5rem; }
+}
